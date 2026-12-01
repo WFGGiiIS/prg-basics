@@ -26,6 +26,7 @@ def max_and_min(arr):
     return min, max
 
 def median(arr):
+    arr = sorted(arr, key=None, reverse=False)
     if len(arr) % 2 != 0:
         result = arr[int((len(arr) - 1) / 2)]
         return result
