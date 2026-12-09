@@ -16,6 +16,6 @@ total = 0
 
 for i in products.items():
     list.append(i)
-    total += products[1][1]
+    total += i[1]
 print(list, total)
 
